@@ -275,6 +275,8 @@ std::vector<wgpu::FeatureName> GetRequiredFeatures(
       wgpu::FeatureName::DawnPartialLoadResolveTexture,
       wgpu::FeatureName::DawnTexelCopyBufferRowAlignment,
       wgpu::FeatureName::FlexibleTextureViews,
+
+      wgpu::FeatureName::ShaderF16,
   };
 
   for (auto feature : kOptionalFeatures) {
